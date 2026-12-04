@@ -13,8 +13,9 @@ The included skills are:
 - `skill-authoring` - author or improve personal Agent Skills
 - `csharp-14` - work with C# 14-specific features and diagnostics
 - `csharp-15` - work with C# 15-specific features and diagnostics
+- `fluentui-blazor-usage` - build and troubleshoot Fluent UI Blazor v5 apps
 
-The plugin package is currently version `0.2.0`.
+The plugin package is currently version `0.3.0`.
 
 ## GitHub Copilot App
 
@@ -44,6 +45,8 @@ The plugin contributes these Agent Skills:
 
 - `/csharp-14` for C# 14 features, diagnostics, and compatibility work
 - `/csharp-15` for C# 15 features, diagnostics, and compatibility work
+- `/fluentui-blazor-usage` for Fluent UI Blazor v5 setup, components, theming,
+  data grids, and v4-to-v5 migration
 - `skill-authoring` for creating or improving Agent Skills
 
 Open **Customize > Skills** to inspect the skills available in the app.
@@ -134,6 +137,7 @@ Inside an interactive session:
 /skills list
 /skills get csharp-14
 /skills get csharp-15
+/skills get fluentui-blazor-usage
 /skills reload
 ```
 
@@ -142,6 +146,7 @@ Then invoke or request a skill explicitly:
 ```text
 Use /csharp-14 to review this C# 14 extension property.
 Use /csharp-15 to review this collection expression with with(...).
+Use /fluentui-blazor-usage to migrate this dialog from Fluent UI Blazor v4 to v5.
 Use /skill-authoring to improve this skill.
 ```
 
@@ -182,6 +187,7 @@ To register only one skill for local testing without installing the plugin:
 ```powershell
 copilot skill add "D:\repos\er-skills\.copilot\skills\csharp-14"
 copilot skill add "D:\repos\er-skills\.copilot\skills\csharp-15"
+copilot skill add "D:\repos\er-skills\.copilot\skills\fluentui-blazor-usage"
 ```
 
 Plugin and personal skill installations may expose the same skill name. Avoid
